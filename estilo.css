@@ -1,0 +1,93 @@
+body {
+            background-color: #1a1a1a;
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            padding: 20px 10px;
+            color: #FFFFFF;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+       
+        .container {
+            width: 100%;
+            max-width: 450px; 
+        }
+
+       
+        .logo-container {
+            margin-bottom: 30px;
+        }
+        .logo-box {
+            display: inline-block;
+            background-color: #000000;
+            border-radius: 50%;
+            padding: 15px;
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.3); 
+        }
+        .logo-text {
+            color: #FFFFFF;
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+      
+        .motto {
+            color: #FFFFFF;
+            font-size: 1.3em;
+            margin-bottom: 40px;
+            line-height: 1.4;
+            padding: 0 10px;
+        }
+        .motto strong {
+            color: #00FFFF;
+        }
+
+        
+        .btn-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 95%;
+            max-width: 380px;
+            margin: 15px auto;
+            padding: 15px 10px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: all 0.2s ease-in-out;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+       
+        .btn-link i {
+            margin-right: 10px;
+            font-size: 1.2em;
+        }
+
+       
+        .btn-whatsapp {
+            background-color: #00FFFF; 
+            color: #111111;
+            border: none;
+            box-shadow: 0 0 15px rgba(0, 255, 255, 0.7); 
+        }
+        .btn-whatsapp:hover {
+            transform: scale(1.05);
+            background-color: #33FFFF;
+        }
+
+        
+        .btn-secondary {
+            background-color: #6e6d6d; 
+            border: 1px solid #00FFFF; 
+        }
+        .btn-secondary:hover {
+            transform: scale(1.03);
+            background-color: #e62e2e;
+        }
